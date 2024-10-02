@@ -1,1 +1,1 @@
-[tinyrenderer] (https://github.com/ssloy/tinyrenderer)
+[tinyrenderer] (https://github.com/ssloy)
